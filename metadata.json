@@ -1,0 +1,6 @@
+{
+  "name": "NT Contract Alert — ระบบจัดการและแจ้งเตือนวันหมดสัญญา NT",
+  "description": "Web Application สำหรับจัดการและแจ้งเตือนวันหมดสัญญาอินเทอร์เน็ตและบริการเครือข่าย NT (National Telecom) เชื่อมต่อ Google Sheets และแจ้งเตือน Gmail ผ่าน Google Apps Script",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
